@@ -1,0 +1,20 @@
+.cor {
+  overflow: hidden;
+  position: absolute;
+  width: 500px;
+  justify-content: center;
+  align-items: center;
+}
+
+html,
+body {
+  overflow: hidden;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ffffff;
+}
